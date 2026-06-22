@@ -1,0 +1,41 @@
+# Local credentials and tool state
+.claude/
+.codex/
+.agents/
+.env
+.env.*
+*.local
+*.secret
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.venv-linux/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyInstaller output
+build/
+dist/
+*.manifest
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.bak.*
